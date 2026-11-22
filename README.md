@@ -15,8 +15,11 @@
 
 - 🔭 Currently focused on building **AI chatbots** for Discord & Telegram + **web & mobile apps**
 - 🤖 Bots with: **music player**, **multimodal AI chat (vision)**, **anti-spam**, **streaming responses**
-- 🌐 Building **Next.js web apps**: student dashboard (Gmail/Calendar) & multi-provider AI chatbot (BYOK)
+- 🧠 Fine-tuning **LLMs**: QLoRA on Qwen2.5-7B for a personal Javanese-Indonesian model, plus multi-provider BYOK AI chat (OpenAI/OpenRouter/Gemini/DeepSeek/Ollama)
+- 🛠️ Building **converter & productivity tools**: all-in-one file converter (21 tools), offline document editor, in-browser QR generator, PC→phone file transfer, temp mail
+- 🌐 Building **Next.js web apps**: student dashboard (Gmail/Calendar), portfolio, single-store e-commerce & AI-assisted template service
 - 📱 Building **Flutter offline-first apps**: notedwork (tasks/schedule/notes) & notedhealth (WIP)
+- 🎙️ Audio-to-text with **faster-whisper**: lecture recordings → clean Indonesian text + Word export
 - 🌱 Learning **Python**, **Google Gemini AI** integration, and production-grade bots
 - ☁️ Comfortable with 24/7 deployments on **Railway** + **Vercel**, persistence with **Supabase (PostgreSQL)** & **Hive**
 - 🎵 Fun fact: Discord bot named **WhoTao**, Telegram bot named **BotJawir**
@@ -45,27 +48,54 @@ Coffee · Tea · Spices · Staples — 100% straight from the farm
 
 ## 🤖 Featured Projects
 
-### 💬 AI Bots
+> 🔒 = private repository (no public GitHub link)
+
+### 🧠 AI / LLM
 
 | 🚀 Project | Description | Stack |
 | --- | --- | --- |
-| 🎵 [WhoTao Discord Bot](https://github.com/Rochwidias/bot-discord-with-gemini-api-key) | Multi-purpose Discord bot: music player (Play/Pause/Skip/Shuffle/Repeat/Queue) + Gemini AI chat, auto-restart, 24/7 on Railway | Python, discord.py, Gemini AI, Supabase, yt-dlp, FFmpeg |
-| 💬 [BotJawir Telegram Bot](https://github.com/Rochwidias/bot-telegram-chat-bot-with-gemini-api) | Telegram AI bot: streaming responses, image (vision) analysis, anti-spam & 5s cooldown, auto logging | Python, python-telegram-bot, Gemini AI |
+| 🔒 **LLM Jhawir** `LLM-Jhawir` | Fine-tune Qwen2.5-7B with QLoRA — a personal Javanese-Indonesian LLM | Python, QLoRA, HuggingFace |
+| 💬 [RuangTanya Chatbot Web](https://github.com/Rochwidias/chat-bot-web) | Multi-provider BYOK chatbot (OpenAI/OpenRouter/Gemini/DeepSeek/Ollama): reasoning Fast/Med/High, image vision, SSE streaming, CSRF + rate-limit + anti-SSRF — [live demo](https://chat-bot-web-flax.vercel.app) | Next.js 16, React 19, TypeScript, Tailwind CSS 4 |
+| 🎙️ [Ruang Transkrip](https://github.com/Rochwidias/audio-to-text) | Audio to text: lecture recordings → tidy Indonesian text + Word (.docx) export, faster-whisper | Python, faster-whisper |
+| 🔒 **CharacterChat** `characterchat-web` | Character chat web app (inspired by character.ai) | Next.js, TypeScript |
 
-### 🌐 Web Apps (Next.js)
-
-| 🚀 Project | Description | Stack |
-| --- | --- | --- |
-| 💬 [RuangTanya Chatbot Web](https://github.com/Rochwidias/chat-bot-web) | Multi-provider BYOK chatbot (OpenAI/OpenRouter/Gemini/DeepSeek/custom Ollama): reasoning Fast/Med/High, image vision (4/pesan), SSE streaming, CSRF + rate-limit + anti-SSRF — [live demo](https://chat-bot-web-flax.vercel.app) | Next.js 16, React 19, TypeScript, Tailwind CSS 4 |
-| 📝 [notedwork Web](https://github.com/Rochwidias/notedwork.web) | Student dashboard: real Gmail + Google Calendar via OAuth (AES-GCM encrypted tokens), tasks, preview mode (no-login), PWA — [live demo](https://notedwork.vercel.app) | Next.js 16, React 19, TypeScript, Tailwind, Supabase |
-
-### 📱 Mobile Apps (Flutter)
+### 🌐 Web Apps
 
 | 🚀 Project | Description | Stack |
 | --- | --- | --- |
-| 📝 [notedwork App](https://github.com/Rochwidias/notedwork-app) | Offline-first rewrite of notedwork web: Hari Ini + Kalender + Tugas + Catatan + Quick Add wizard, ID/EN (369 keys), local notifications, 59+ tests | Flutter, Dart, Hive, Riverpod, flutter_local_notifications |
-| 🏥 [notedhealth App](https://github.com/Rochwidias/notedhealth-app) | 🚧 WIP — health companion app (Flutter). Follow repo for progress | Flutter, Dart |
-| 🏪 [Kedai Nusantara Store](https://rochwidias-store.vercel.app) | E-commerce for farm produce: product catalog, cart, checkout & QRIS payment | Next.js, Tailwind CSS, Vercel |
+| 📝 [notedwork Web](https://github.com/Rochwidias/notedwork.web) | Student dashboard: real Gmail + Google Calendar via OAuth (AES-GCM encrypted tokens), tasks, preview mode, PWA — [live demo](https://notedwork.vercel.app) | Next.js 16, TypeScript, Tailwind, Supabase |
+| 🔒 **Personal Web** `personal-web` | Portfolio + mini-games + tools in one website — [live demo](https://rochwidias.vercel.app) | Next.js 16, React 19, TypeScript |
+| 🛒 🔒 **Toko Online** `E-commerce` | Single-store e-commerce: catalog, cart, checkout, manual bank transfer + admin panel, Indonesian UI, Rupiah — [live demo](https://e-commerce-three-lime-47.vercel.app) | Next.js 16, TypeScript, Tailwind, Supabase |
+
+### 🛠️ Tools
+
+| 🚀 Project | Description | Stack |
+| --- | --- | --- |
+| 🔒 **Konvertin** `konvertin` | All-in-one file converter (inspired by iLovePDF) — 21 tools, most conversions run right in the browser, free limit 10/day per device, no login — [live demo](https://konvertin-rose.vercel.app) | Next.js 16, TypeScript, React 19, Tailwind |
+| 🔒 **Draftly** `draftly` | Offline document editor in the browser — Word, Excel, PDF, PPT — [live demo](https://draftly-pi-seven.vercel.app) | Next.js, TypeScript |
+| 🔒 **QR Studio** `qr-generator-web` | QR generator 100% in the browser: link/text/WiFi/email/phone/business card, custom colors + logo, download PNG/SVG/batch ZIP, private (data never leaves your device) — [live demo](https://qr-generator-web-pi.vercel.app) | Next.js, TypeScript |
+| 🔒 **DropQR** `dropqr` | Move files PC → phone over the same WiFi or QR — no cloud, no app on your phone — [live demo](https://dropqr-teal.vercel.app) | Next.js, TypeScript |
+| 🔒 **Sekejap** `temp-email-rochwidias` | Temporary email service — disposable inbox | Next.js, node:sqlite |
+
+### 📱 Mobile Apps
+
+| 🚀 Project | Description | Stack |
+| --- | --- | --- |
+| 📝 [notedwork App](https://github.com/Rochwidias/notedwork-app) | Offline-first: Hari Ini + Kalender + Tugas + Catatan + Quick Add wizard, ID/EN (369 keys), local notifications, 59+ tests | Flutter, Dart, Hive, Riverpod |
+| 🏥 [notedhealth App](https://github.com/Rochwidias/notedhealth-app) | 🚧 WIP — health companion app (Flutter) | Flutter, Dart |
+
+### 🤖 Bots
+
+| 🚀 Project | Description | Stack |
+| --- | --- | --- |
+| 🎵 [WhoTao Discord Bot](https://github.com/Rochwidias/bot-discord-with-gemini-api-key) | Multi-purpose Discord bot: music player (Play/Pause/Skip/Shuffle/Repeat/Queue) + Gemini AI chat, auto-restart, 24/7 on Railway | Python, discord.py, Gemini, Supabase, yt-dlp, FFmpeg |
+| 💬 [BotJawir Telegram Bot](https://github.com/Rochwidias/bot-telegram-chat-bot-with-gemini-api) | Telegram AI bot: streaming responses, image vision, anti-spam 5s cooldown, auto logging | Python, python-telegram-bot, Gemini |
+
+### 🎓 Academic
+
+| 🚀 Project | Description | Stack |
+| --- | --- | --- |
+| 🎨 [CraftAI Studio](https://github.com/Rochwidias/B2C-TUGAS-UAS) | B2C AI-Assisted Template Customization Service: customer picks a template + brief, AI generates a draft website, developer finalizes & deploys — [live demo](https://b2-c-tugas-uas.vercel.app) | Next.js, AI |
 
 ---
 
