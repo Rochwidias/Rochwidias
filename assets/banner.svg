@@ -1,0 +1,77 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#101B31"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientTransform="translate(200 20) rotate(45) scale(430 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientTransform="translate(1050 310) rotate(-135) scale(390 310)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#1E293B" stroke-opacity="0.45" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+    <rect width="1200" height="320" fill="url(#glowGreen)"/>
+
+    <!-- left accent -->
+    <rect x="76" y="61" width="26" height="2" rx="1" fill="#38BDF8"/>
+    <text x="76" y="90" fill="#38BDF8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="5">REN ROCHWIDIAS</text>
+
+    <text x="72" y="166" fill="#F8FAFC" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">Ren Rochwidias</text>
+    <text x="76" y="210" fill="#94A3B8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21">AI chatbots &#183; web apps &#183; small tools that ship.</text>
+
+    <!-- chips -->
+    <rect x="76" y="238" width="252" height="38" rx="19" fill="#0F1B2E" stroke="#24324D"/>
+    <circle cx="98" cy="257" r="4" fill="#34D399"/>
+    <text x="114" y="262" fill="#CBD5E1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13">Founder &#183; Kedai Nusantara</text>
+
+    <rect x="340" y="238" width="118" height="38" rx="19" fill="#0F1B2E" stroke="#24324D"/>
+    <text x="370" y="262" fill="#CBD5E1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13">Indonesia</text>
+
+    <!-- constellation -->
+    <circle cx="1010" cy="160" r="104" stroke="#38BDF8" stroke-opacity="0.08"/>
+    <circle cx="1010" cy="160" r="64" stroke="#38BDF8" stroke-opacity="0.16"/>
+
+    <g stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5">
+      <path d="M1010 160L900 95"/>
+      <path d="M1010 160L1108 120"/>
+      <path d="M1010 160L905 225"/>
+      <path d="M1010 160L1085 225"/>
+      <path d="M1010 160L1010 60"/>
+      <path d="M900 95L1108 120"/>
+      <path d="M905 225L1085 225"/>
+      <path d="M900 95L905 225"/>
+    </g>
+
+    <g fill="#38BDF8">
+      <circle cx="900" cy="95" r="5"/>
+      <circle cx="905" cy="225" r="5"/>
+      <circle cx="1010" cy="60" r="4"/>
+    </g>
+    <g fill="#34D399">
+      <circle cx="1108" cy="120" r="6"/>
+      <circle cx="1085" cy="225" r="4"/>
+    </g>
+    <circle cx="1010" cy="160" r="14" fill="#38BDF8" opacity="0.25" filter="url(#soft)"/>
+    <circle cx="1010" cy="160" r="8" fill="#38BDF8"/>
+    <circle cx="1010" cy="160" r="3" fill="#E0F2FE"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" stroke="#1F2A44"/>
+</svg>
