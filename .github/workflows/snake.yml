@@ -14,6 +14,13 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      - name: generate stats cards
+        run: python3 scripts/gen_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: generate snake.svg from github contribution graph
         uses: Platane/snk/svg-only@v3
         with:
