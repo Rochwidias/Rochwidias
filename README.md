@@ -85,18 +85,12 @@ Coffee, tea, spices and staples, sourced straight from Indonesian farms and deli
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rochwidias&show_icons=true&theme=tokyonight&hide_border=true" alt="Rochwidias's stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Rochwidias&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Rochwidias&show_icons=true&theme=tokyonight&hide_border=true" alt="Rochwidias's stats" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=Rochwidias&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 <div align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Rochwidias&theme=tokyonight&hide_border=true" alt="Streak stats" />
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Rochwidias&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Trophies" />
 </div>
 
 ### 🐍 Eat my contributions
