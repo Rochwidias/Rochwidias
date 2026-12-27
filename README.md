@@ -14,7 +14,7 @@ I'm Ren — I build **AI chatbots, web apps and small tools that people actually
 
 ### Now
 
-Building **Jepret**, a browser photobooth with 18 templates, canvas filters and a QRIS support page — photos never leave the device. Also fine-tuning **LLM Jhawir**, a Qwen2.5-7B QLoRA run for Javanese-Indonesian conversation.
+Building **Jepret**, a browser photobooth with 48 templates, canvas filters and a QRIS support page — photos never leave the device. Also fine-tuning **LLM Jhawir**, a Qwen2.5-2B QLoRA bilingual assistant for Indonesian and Javanese, and wiring up **PixelAgent HQ**, a pixel-art AI office where agents plan, review and ship artifacts on their own.
 
 ### Selected work
 
@@ -30,25 +30,38 @@ Building **Jepret**, a browser photobooth with 18 templates, canvas filters and 
 **Konvertin** — an iLovePDF-style workspace that grew to **51 tools**, most conversions running client-side, 25 free conversions a day per device, no account needed.
 `Next.js · TypeScript · client-side processing` · private repo
 
+**PixelAgent HQ** — a pixel-art office of AI agents: the Owner writes a brief, a CEO agent breaks it into tasks, supervisors and members work, review and revise, then ship downloadable artifacts. Everything visible live in the 2D office, Live Terminal and Kanban. Runs on local JSON storage with a demo mode that needs no external model.
+`Next.js · TypeScript · OpenAI / Gemini / Ollama` · private repo
+
+**Sekar** — wedding invitations as images: pick one of eight poster themes, fill in names, date and venue, upload a photo, download a high-res PNG for WhatsApp. No links, no PDF.
+`Next.js · Cloudflare Workers · Hyperdrive` · private repo
+
 ### Kedai Nusantara
 
-Coffee, tea, spices and staples, sourced straight from Indonesian farms and delivered nationwide. The storefront is offline right now — behind it is a self-hosted Next.js 16 + PostgreSQL 17 shop with QRIS checkout and an admin back-office.
+Coffee, tea, spices and staples, sourced straight from Indonesian farms and delivered nationwide. The storefront is offline right now — behind it is a self-hosted Next.js 16 + PostgreSQL 17 shop with QRIS checkout and an admin back-office, deployable via Docker or Cloudflare Workers.
+`code: E-commerce repo (private)`
 
 ### More projects
 
 **Bots**
 - [WhoTao](https://github.com/Rochwidias/bot-discord-with-gemini-api-key) — Discord music player + Gemini chat, 24/7 on Railway.
 - [BotJawir](https://github.com/Rochwidias/bot-telegram-chat-bot-with-gemini-api) — Telegram Gemini bot with streaming replies, image understanding and a 5-second anti-spam cooldown.
+- **botdiscord** — multifunction Discord bot with 22 slash commands: moderation, utility, fun and AI. Private.
 
 **AI & audio**
 - [Ruang Transkrip](https://github.com/Rochwidias/audio-to-text) — lecture recordings to clean Indonesian text and Word export, powered by faster-whisper.
-- **CharacterChat** — character-driven AI chat app. Private.
+- **CharacterChat** — roleplay chat with custom characters that have mood, closeness and memory; runs locally on SQLite with any OpenAI-compatible model server. Private.
+- **skills** — backup of every agent skill on my machines (Hermes, Codex) pushed to GitHub so nothing gets lost. Private.
 
-**Web tools**
+**Payments & web tools**
+- **QRISGate** — QRIS payment gateway: unique-amount invoices, dynamic QR checkout pages, an Android payment listener and signed webhooks to merchants. Private.
 - **Draftly** — offline document editor for Word, Excel, PDF and PowerPoint. Private.
 - **QR Studio** — client-side QR generator with custom colors, logo and batch ZIP. Private.
 - **DropQR** — PC-to-phone file transfer over the same WiFi, no app needed. Private.
 - **Sekejap** — disposable temp-mail service on node:sqlite. Private.
+
+**Learning**
+- **AgentPath** — 59 lessons across 6 tracks, from AI fundamentals and vibe coding to fullstack and AI agents, in Indonesian. Private.
 
 **Mobile**
 - [notedwork app](https://github.com/Rochwidias/notedwork-app) — offline-first Flutter app for tasks, calendar and notes; 369 i18n keys and 76 tests.
