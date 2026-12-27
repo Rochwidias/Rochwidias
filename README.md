@@ -2,7 +2,11 @@
   <img src="https://raw.githubusercontent.com/Rochwidias/Rochwidias/main/assets/banner.svg" alt="Ren Rochwidias — AI chatbots, web apps and small tools" width="100%" />
 </div>
 
-I'm Ren — I build **AI chatbots, web apps and small tools that people actually use**. Most days that means TypeScript, Next.js and Python. Student in Indonesia, founder of **Kedai Nusantara**.
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Ren+%F0%9F%91%8B;AI+chatbots+%C2%B7+web+apps+%C2%B7+small+tools;TypeScript+%C2%B7+Next.js+%C2%B7+Python;Founder+of+Kedai+Nusantara" alt="Typing SVG" />
+  </a>
+</div>
 
 <div align="center">
 
@@ -10,13 +14,21 @@ I'm Ren — I build **AI chatbots, web apps and small tools that people actually
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rencaesar-rochwidias/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rochwidias)
 
+![](https://komarev.com/ghpvc/?username=Rochwidias&color=38BDF8&style=for-the-badge)
+
 </div>
 
-### Now
+---
+
+### 👋 About
+
+I'm Ren — I build **AI chatbots, web apps and small tools that people actually use**. Most days that means TypeScript, Next.js and Python. Student in Indonesia, founder of **Kedai Nusantara**.
+
+### 🔥 Now
 
 Building **Jepret**, a browser photobooth with 48 templates, canvas filters and a QRIS support page — photos never leave the device. Also fine-tuning **LLM Jhawir**, a Qwen2.5-2B QLoRA bilingual assistant for Indonesian and Javanese, and wiring up **PixelAgent HQ**, a pixel-art AI office where agents plan, review and ship artifacts on their own.
 
-### Selected work
+### 🚀 Selected work
 
 **[rochwidias.my.id](https://rochwidias.my.id)** — my portfolio turned playground: nine playable games and three everyday tools, all live, no mockups.
 `Next.js 16 · Three.js · Cloudflare Pages`
@@ -36,12 +48,12 @@ Building **Jepret**, a browser photobooth with 48 templates, canvas filters and 
 **Sekar** — wedding invitations as images: pick one of eight poster themes, fill in names, date and venue, upload a photo, download a high-res PNG for WhatsApp. No links, no PDF.
 `Next.js · Cloudflare Workers · Hyperdrive` · private repo
 
-### Kedai Nusantara
+### 🍜 Kedai Nusantara
 
 Coffee, tea, spices and staples, sourced straight from Indonesian farms and delivered nationwide. The storefront is offline right now — behind it is a self-hosted Next.js 16 + PostgreSQL 17 shop with QRIS checkout and an admin back-office, deployable via Docker or Cloudflare Workers.
 `code: E-commerce repo (private)`
 
-### More projects
+### 🗂 More projects
 
 **Bots**
 - [WhoTao](https://github.com/Rochwidias/bot-discord-with-gemini-api-key) — Discord music player + Gemini chat, 24/7 on Railway.
@@ -70,7 +82,32 @@ Coffee, tea, spices and staples, sourced straight from Indonesian farms and deli
 **Academic**
 - [Aether Creative](https://github.com/Rochwidias/B2C-TUGAS-UAS) — poster-creation platform for Indonesian MSMEs, frontend-only UAS project.
 
-### Stack
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rochwidias&show_icons=true&theme=tokyonight&hide_border=true" alt="Rochwidias's stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Rochwidias&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Rochwidias&theme=tokyonight&hide_border=true" alt="Streak stats" />
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Rochwidias&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Trophies" />
+</div>
+
+### 🐍 Eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rochwidias/Rochwidias/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rochwidias/Rochwidias/output/github-contribution-grid-snake.svg">
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Rochwidias/Rochwidias/output/github-contribution-grid-snake.svg">
+</picture>
+
+### 💻 Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,tailwind,flutter,dart,postgres,supabase,docker,cloudflare,git&theme=dark" alt="Python, TypeScript, Next.js, React, Tailwind, Flutter, Dart, PostgreSQL, Supabase, Docker, Cloudflare, Git" />
@@ -78,7 +115,7 @@ Coffee, tea, spices and staples, sourced straight from Indonesian farms and deli
 
 `Gemini · OpenAI · OpenRouter · DeepSeek · Hugging Face · discord.py · python-telegram-bot`
 
-### Find me
+### 📬 Find me
 
 [Website](https://rochwidias.my.id) · [LinkedIn](https://www.linkedin.com/in/rencaesar-rochwidias/) · [GitHub](https://github.com/Rochwidias)
 
